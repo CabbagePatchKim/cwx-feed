@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated": "2026-11-28T23:35:49.149729-07:00",
+ "generated": "2026-11-29T00:35:18.845355-07:00",
  "snow_regime_adjusted": false,
  "storms": [
   {
@@ -237,43 +237,43 @@
     },
     {
      "model": "GEFS",
-     "cycle": "11/28 18z",
-     "init": "2026-11-28T11:00:00-07:00",
+     "cycle": "11/29 00z",
+     "init": "2026-11-28T17:00:00-07:00",
      "covers_full_storm": true,
-     "run_ends": "2026-12-05T11:00:00-07:00",
+     "run_ends": "2026-12-05T17:00:00-07:00",
      "snow_level_ft": null,
      "flow": null,
      "modes": null,
      "points": {
       "alta": {
        "type": "ensemble",
-       "members_wet": 28,
+       "members_wet": 26,
        "members": 31,
-       "mean_water_in": 0.28
+       "mean_water_in": 0.3
       },
       "snowbird": {
        "type": "ensemble",
-       "members_wet": 28,
+       "members_wet": 26,
        "members": 31,
-       "mean_water_in": 0.28
+       "mean_water_in": 0.3
       },
       "solitude": {
        "type": "ensemble",
-       "members_wet": 28,
+       "members_wet": 26,
        "members": 31,
-       "mean_water_in": 0.28
+       "mean_water_in": 0.3
       },
       "brighton": {
        "type": "ensemble",
-       "members_wet": 28,
+       "members_wet": 26,
        "members": 31,
-       "mean_water_in": 0.28
+       "mean_water_in": 0.3
       },
       "park_city": {
        "type": "ensemble",
-       "members_wet": 28,
+       "members_wet": 26,
        "members": 31,
-       "mean_water_in": 0.28
+       "mean_water_in": 0.3
       }
      }
     },
@@ -442,19 +442,44 @@
     },
     {
      "model": "GEFS",
-     "cycle": "11/28 18z",
-     "init": "2026-11-28T11:00:00-07:00",
-     "covers_full_storm": false,
-     "run_ends": "2026-12-05T11:00:00-07:00",
+     "cycle": "11/29 00z",
+     "init": "2026-11-28T17:00:00-07:00",
+     "covers_full_storm": true,
+     "run_ends": "2026-12-05T17:00:00-07:00",
      "snow_level_ft": null,
      "flow": null,
      "modes": null,
      "points": {
-      "alta": null,
-      "snowbird": null,
-      "solitude": null,
-      "brighton": null,
-      "park_city": null
+      "alta": {
+       "type": "ensemble",
+       "members_wet": 14,
+       "members": 31,
+       "mean_water_in": 0.25
+      },
+      "snowbird": {
+       "type": "ensemble",
+       "members_wet": 14,
+       "members": 31,
+       "mean_water_in": 0.25
+      },
+      "solitude": {
+       "type": "ensemble",
+       "members_wet": 14,
+       "members": 31,
+       "mean_water_in": 0.25
+      },
+      "brighton": {
+       "type": "ensemble",
+       "members_wet": 14,
+       "members": 31,
+       "mean_water_in": 0.25
+      },
+      "park_city": {
+       "type": "ensemble",
+       "members_wet": 14,
+       "members": 31,
+       "mean_water_in": 0.25
+      }
      }
     }
    ]

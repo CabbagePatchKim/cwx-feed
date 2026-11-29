@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
- "generated": "2026-11-28T23:35:49.149729-07:00",
- "code_version": "v1.13.1",
+ "generated": "2026-11-29T00:35:18.845355-07:00",
+ "code_version": "v1.13.2",
  "timezone": "America/Denver",
  "units": {
   "water": "in",
@@ -51,8 +51,8 @@
   },
   {
    "model": "GEFS",
-   "cycle": "11/28 18z",
-   "init": "2026-11-28T11:00:00-07:00"
+   "cycle": "11/29 00z",
+   "init": "2026-11-28T17:00:00-07:00"
   },
   {
    "model": "GFS",
