@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated": "2026-12-03T05:21:50.177275-07:00",
+ "generated": "2026-12-03T08:17:25.617117-07:00",
  "snow_regime_adjusted": false,
  "storms": [
   {
@@ -15,10 +15,6 @@
    },
    "notes": [
     {
-     "label": "note",
-     "text": "IFS ends 3 h later"
-    },
-    {
      "label": "flow (RDPS)",
      "text": "SW warm -3C 14% -> SW mild -5C 72% -> NW mild -10C 13%"
     },
@@ -30,18 +26,18 @@
    "models": [
     {
      "model": "HRRR",
-     "cycle": "12/03 06z",
-     "init": "2026-12-02T23:00:00-07:00",
+     "cycle": "12/03 12z",
+     "init": "2026-12-03T05:00:00-07:00",
      "covers_full_storm": false,
-     "run_ends": "2026-12-04T23:00:00-07:00",
+     "run_ends": "2026-12-05T05:00:00-07:00",
      "snow_level_ft": {
       "start": 9300,
       "end": 9300,
       "start_below_ground": true,
       "end_below_ground": true
      },
-     "flow": "SW warm -3C 60% -> SW mild -6C 40%",
-     "modes": "frontal 99%",
+     "flow": "SW warm -4C 73% -> SW mild -8C 27%",
+     "modes": "frontal 92%",
      "points": {
       "alta": null,
       "snowbird": null,
@@ -240,57 +236,57 @@
     },
     {
      "model": "IFS",
-     "cycle": "12/03 00z",
-     "init": "2026-12-02T17:00:00-07:00",
+     "cycle": "12/03 06z",
+     "init": "2026-12-02T23:00:00-07:00",
      "covers_full_storm": true,
-     "run_ends": "2026-12-09T17:00:00-07:00",
+     "run_ends": "2026-12-08T23:00:00-07:00",
      "snow_level_ft": {
-      "start": 7100,
+      "start": 7200,
       "end": 7100,
       "start_below_ground": false,
       "end_below_ground": true
      },
-     "flow": "SW warm -3C 16% -> S/E warm -3C 11% -> SW mild -7C 36% -> W mild -10C 30% -> N cold -10C 7%",
-     "modes": "frontal 54% -> post-frontal 46%",
+     "flow": "SW warm -3C 26% -> SW mild -7C 53% -> N cold -10C 21%",
+     "modes": "frontal 53% -> post-frontal 47%",
      "points": {
       "alta": {
        "type": "deterministic",
-       "water_in": 0.98,
-       "snow_in": 16.1,
+       "water_in": 0.86,
+       "snow_in": 14.2,
        "snow_in_regime": null
       },
       "snowbird": {
        "type": "deterministic",
-       "water_in": 0.95,
-       "snow_in": 14.8,
+       "water_in": 0.84,
+       "snow_in": 13.2,
        "snow_in_regime": null
       },
       "solitude": {
        "type": "deterministic",
-       "water_in": 1.01,
-       "snow_in": 15.5,
+       "water_in": 0.88,
+       "snow_in": 13.4,
        "snow_in_regime": null
       },
       "brighton": {
        "type": "deterministic",
-       "water_in": 1.06,
-       "snow_in": 17.0,
+       "water_in": 0.89,
+       "snow_in": 14.3,
        "snow_in_regime": null
       },
       "park_city": {
        "type": "deterministic",
-       "water_in": 1.09,
-       "snow_in": 17.0,
+       "water_in": 0.91,
+       "snow_in": 13.9,
        "snow_in_regime": null
       }
      }
     },
     {
      "model": "GEFS",
-     "cycle": "12/03 00z",
-     "init": "2026-12-02T17:00:00-07:00",
+     "cycle": "12/03 06z",
+     "init": "2026-12-02T23:00:00-07:00",
      "covers_full_storm": true,
-     "run_ends": "2026-12-09T17:00:00-07:00",
+     "run_ends": "2026-12-09T23:00:00-07:00",
      "snow_level_ft": null,
      "flow": null,
      "modes": null,
@@ -299,31 +295,31 @@
        "type": "ensemble",
        "members_wet": 31,
        "members": 31,
-       "mean_water_in": 1.09
+       "mean_water_in": 0.98
       },
       "snowbird": {
        "type": "ensemble",
        "members_wet": 31,
        "members": 31,
-       "mean_water_in": 1.09
+       "mean_water_in": 0.98
       },
       "solitude": {
        "type": "ensemble",
        "members_wet": 31,
        "members": 31,
-       "mean_water_in": 1.09
+       "mean_water_in": 0.98
       },
       "brighton": {
        "type": "ensemble",
        "members_wet": 31,
        "members": 31,
-       "mean_water_in": 1.09
+       "mean_water_in": 0.98
       },
       "park_city": {
        "type": "ensemble",
        "members_wet": 31,
        "members": 31,
-       "mean_water_in": 1.09
+       "mean_water_in": 0.98
       }
      }
     },
