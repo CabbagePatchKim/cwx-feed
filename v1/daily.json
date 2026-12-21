@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated": "2026-12-20T14:18:28.749307-07:00",
+ "generated": "2026-12-20T17:18:09.741426-07:00",
  "points": {
   "alta": [
    {
@@ -68,27 +68,22 @@
    },
    {
     "model": "RRFS",
-    "cycle": "12/20 12z",
-    "init": "2026-12-20T05:00:00-07:00",
+    "cycle": "12/20 18z",
+    "init": "2026-12-20T11:00:00-07:00",
     "ensemble": false,
     "days": [
      {
       "start": "2026-12-20T05:00:00-07:00",
       "end": "2026-12-21T05:00:00-07:00",
-      "amounts": {
-       "type": "deterministic",
-       "water_in": 0.0,
-       "snow_in": 0.0,
-       "snow_in_regime": null
-      }
+      "amounts": null
      },
      {
       "start": "2026-12-21T05:00:00-07:00",
       "end": "2026-12-22T05:00:00-07:00",
       "amounts": {
        "type": "deterministic",
-       "water_in": 0.66,
-       "snow_in": 14.4,
+       "water_in": 0.75,
+       "snow_in": 16.2,
        "snow_in_regime": null
       }
      },
@@ -97,8 +92,8 @@
       "end": "2026-12-23T05:00:00-07:00",
       "amounts": {
        "type": "deterministic",
-       "water_in": 0.49,
-       "snow_in": 13.2,
+       "water_in": 0.44,
+       "snow_in": 11.7,
        "snow_in_regime": null
       }
      },
@@ -214,27 +209,22 @@
    },
    {
     "model": "GFS",
-    "cycle": "12/20 12z",
-    "init": "2026-12-20T05:00:00-07:00",
+    "cycle": "12/20 18z",
+    "init": "2026-12-20T11:00:00-07:00",
     "ensemble": false,
     "days": [
      {
       "start": "2026-12-20T05:00:00-07:00",
       "end": "2026-12-21T05:00:00-07:00",
-      "amounts": {
-       "type": "deterministic",
-       "water_in": 0.0,
-       "snow_in": 0.0,
-       "snow_in_regime": null
-      }
+      "amounts": null
      },
      {
       "start": "2026-12-21T05:00:00-07:00",
       "end": "2026-12-22T05:00:00-07:00",
       "amounts": {
        "type": "deterministic",
-       "water_in": 0.23,
-       "snow_in": 5.1,
+       "water_in": 0.25,
+       "snow_in": 5.6,
        "snow_in_regime": null
       }
      },
@@ -243,8 +233,8 @@
       "end": "2026-12-23T05:00:00-07:00",
       "amounts": {
        "type": "deterministic",
-       "water_in": 0.44,
-       "snow_in": 11.8,
+       "water_in": 0.42,
+       "snow_in": 11.2,
        "snow_in_regime": null
       }
      },
@@ -253,8 +243,8 @@
       "end": "2026-12-24T05:00:00-07:00",
       "amounts": {
        "type": "deterministic",
-       "water_in": 0.04,
-       "snow_in": 1.3,
+       "water_in": 0.03,
+       "snow_in": 1.0,
        "snow_in_regime": null
       }
      },
@@ -263,8 +253,8 @@
       "end": "2026-12-25T05:00:00-07:00",
       "amounts": {
        "type": "deterministic",
-       "water_in": 0.07,
-       "snow_in": 1.2,
+       "water_in": 0.04,
+       "snow_in": 0.7,
        "snow_in_regime": null
       }
      },
@@ -273,8 +263,8 @@
       "end": "2026-12-26T05:00:00-07:00",
       "amounts": {
        "type": "deterministic",
-       "water_in": 0.12,
-       "snow_in": 2.4,
+       "water_in": 0.02,
+       "snow_in": 0.4,
        "snow_in_regime": null
       }
      },
@@ -601,8 +591,8 @@
    },
    {
     "model": "ENS",
-    "cycle": "12/20 06z",
-    "init": "2026-12-19T23:00:00-07:00",
+    "cycle": "12/20 12z",
+    "init": "2026-12-20T05:00:00-07:00",
     "ensemble": true,
     "days": [
      {
@@ -622,7 +612,7 @@
        "type": "ensemble",
        "members_wet": 50,
        "members": 50,
-       "mean_water_in": 0.29
+       "mean_water_in": 0.27
       }
      },
      {
@@ -630,7 +620,7 @@
       "end": "2026-12-23T05:00:00-07:00",
       "amounts": {
        "type": "ensemble",
-       "members_wet": 34,
+       "members_wet": 35,
        "members": 50,
        "mean_water_in": 0.13
       }
@@ -652,33 +642,58 @@
        "type": "ensemble",
        "members_wet": 0,
        "members": 50,
-       "mean_water_in": 0.01
+       "mean_water_in": 0.0
       }
      },
      {
       "start": "2026-12-25T05:00:00-07:00",
       "end": "2026-12-26T05:00:00-07:00",
-      "amounts": null
+      "amounts": {
+       "type": "ensemble",
+       "members_wet": 10,
+       "members": 50,
+       "mean_water_in": 0.06
+      }
      },
      {
       "start": "2026-12-26T05:00:00-07:00",
       "end": "2026-12-27T05:00:00-07:00",
-      "amounts": null
+      "amounts": {
+       "type": "ensemble",
+       "members_wet": 2,
+       "members": 50,
+       "mean_water_in": 0.01
+      }
      },
      {
       "start": "2026-12-27T05:00:00-07:00",
       "end": "2026-12-28T05:00:00-07:00",
-      "amounts": null
+      "amounts": {
+       "type": "ensemble",
+       "members_wet": 11,
+       "members": 50,
+       "mean_water_in": 0.06
+      }
      },
      {
       "start": "2026-12-28T05:00:00-07:00",
       "end": "2026-12-29T05:00:00-07:00",
-      "amounts": null
+      "amounts": {
+       "type": "ensemble",
+       "members_wet": 0,
+       "members": 50,
+       "mean_water_in": 0.0
+      }
      },
      {
       "start": "2026-12-29T05:00:00-07:00",
       "end": "2026-12-30T05:00:00-07:00",
-      "amounts": null
+      "amounts": {
+       "type": "ensemble",
+       "members_wet": 8,
+       "members": 50,
+       "mean_water_in": 0.04
+      }
      }
     ]
    }
@@ -749,27 +764,22 @@
    },
    {
     "model": "RRFS",
-    "cycle": "12/20 12z",
-    "init": "2026-12-20T05:00:00-07:00",
+    "cycle": "12/20 18z",
+    "init": "2026-12-20T11:00:00-07:00",
     "ensemble": false,
     "days": [
      {
       "start": "2026-12-20T05:00:00-07:00",
       "end": "2026-12-21T05:00:00-07:00",
-      "amounts": {
-       "type": "deterministic",
-       "water_in": 0.0,
-       "snow_in": 0.0,
-       "snow_in_regime": null
-      }
+      "amounts": null
      },
      {
       "start": "2026-12-21T05:00:00-07:00",
       "end": "2026-12-22T05:00:00-07:00",
       "amounts": {
        "type": "deterministic",
-       "water_in": 0.61,
-       "snow_in": 12.3,
+       "water_in": 0.66,
+       "snow_in": 13.3,
        "snow_in_regime": null
       }
      },
@@ -778,8 +788,8 @@
       "end": "2026-12-23T05:00:00-07:00",
       "amounts": {
        "type": "deterministic",
-       "water_in": 0.48,
-       "snow_in": 12.5,
+       "water_in": 0.46,
+       "snow_in": 11.6,
        "snow_in_regime": null
       }
      },
@@ -895,27 +905,22 @@
    },
    {
     "model": "GFS",
-    "cycle": "12/20 12z",
-    "init": "2026-12-20T05:00:00-07:00",
+    "cycle": "12/20 18z",
+    "init": "2026-12-20T11:00:00-07:00",
     "ensemble": false,
     "days": [
      {
       "start": "2026-12-20T05:00:00-07:00",
       "end": "2026-12-21T05:00:00-07:00",
-      "amounts": {
-       "type": "deterministic",
-       "water_in": 0.0,
-       "snow_in": 0.0,
-       "snow_in_regime": null
-      }
+      "amounts": null
      },
      {
       "start": "2026-12-21T05:00:00-07:00",
       "end": "2026-12-22T05:00:00-07:00",
       "amounts": {
        "type": "deterministic",
-       "water_in": 0.23,
-       "snow_in": 4.6,
+       "water_in": 0.25,
+       "snow_in": 5.1,
        "snow_in_regime": null
       }
      },
@@ -924,8 +929,8 @@
       "end": "2026-12-23T05:00:00-07:00",
       "amounts": {
        "type": "deterministic",
-       "water_in": 0.45,
-       "snow_in": 11.5,
+       "water_in": 0.42,
+       "snow_in": 10.7,
        "snow_in_regime": null
       }
      },
@@ -934,8 +939,8 @@
       "end": "2026-12-24T05:00:00-07:00",
       "amounts": {
        "type": "deterministic",
-       "water_in": 0.05,
-       "snow_in": 1.3,
+       "water_in": 0.04,
+       "snow_in": 1.0,
        "snow_in_regime": null
       }
      },
@@ -944,8 +949,8 @@
       "end": "2026-12-25T05:00:00-07:00",
       "amounts": {
        "type": "deterministic",
-       "water_in": 0.07,
-       "snow_in": 1.1,
+       "water_in": 0.04,
+       "snow_in": 0.7,
        "snow_in_regime": null
       }
      },
@@ -954,8 +959,8 @@
       "end": "2026-12-26T05:00:00-07:00",
       "amounts": {
        "type": "deterministic",
-       "water_in": 0.12,
-       "snow_in": 2.3,
+       "water_in": 0.02,
+       "snow_in": 0.4,
        "snow_in_regime": null
       }
      },
@@ -1282,8 +1287,8 @@
    },
    {
     "model": "ENS",
-    "cycle": "12/20 06z",
-    "init": "2026-12-19T23:00:00-07:00",
+    "cycle": "12/20 12z",
+    "init": "2026-12-20T05:00:00-07:00",
     "ensemble": true,
     "days": [
      {
@@ -1303,7 +1308,7 @@
        "type": "ensemble",
        "members_wet": 50,
        "members": 50,
-       "mean_water_in": 0.28
+       "mean_water_in": 0.27
       }
      },
      {
@@ -1311,7 +1316,7 @@
       "end": "2026-12-23T05:00:00-07:00",
       "amounts": {
        "type": "ensemble",
-       "members_wet": 36,
+       "members_wet": 35,
        "members": 50,
        "mean_water_in": 0.13
       }
@@ -1333,33 +1338,58 @@
        "type": "ensemble",
        "members_wet": 0,
        "members": 50,
-       "mean_water_in": 0.01
+       "mean_water_in": 0.0
       }
      },
      {
       "start": "2026-12-25T05:00:00-07:00",
       "end": "2026-12-26T05:00:00-07:00",
-      "amounts": null
+      "amounts": {
+       "type": "ensemble",
+       "members_wet": 10,
+       "members": 50,
+       "mean_water_in": 0.06
+      }
      },
      {
       "start": "2026-12-26T05:00:00-07:00",
       "end": "2026-12-27T05:00:00-07:00",
-      "amounts": null
+      "amounts": {
+       "type": "ensemble",
+       "members_wet": 2,
+       "members": 50,
+       "mean_water_in": 0.01
+      }
      },
      {
       "start": "2026-12-27T05:00:00-07:00",
       "end": "2026-12-28T05:00:00-07:00",
-      "amounts": null
+      "amounts": {
+       "type": "ensemble",
+       "members_wet": 11,
+       "members": 50,
+       "mean_water_in": 0.06
+      }
      },
      {
       "start": "2026-12-28T05:00:00-07:00",
       "end": "2026-12-29T05:00:00-07:00",
-      "amounts": null
+      "amounts": {
+       "type": "ensemble",
+       "members_wet": 1,
+       "members": 50,
+       "mean_water_in": 0.0
+      }
      },
      {
       "start": "2026-12-29T05:00:00-07:00",
       "end": "2026-12-30T05:00:00-07:00",
-      "amounts": null
+      "amounts": {
+       "type": "ensemble",
+       "members_wet": 8,
+       "members": 50,
+       "mean_water_in": 0.04
+      }
      }
     ]
    }
@@ -1430,27 +1460,22 @@
    },
    {
     "model": "RRFS",
-    "cycle": "12/20 12z",
-    "init": "2026-12-20T05:00:00-07:00",
+    "cycle": "12/20 18z",
+    "init": "2026-12-20T11:00:00-07:00",
     "ensemble": false,
     "days": [
      {
       "start": "2026-12-20T05:00:00-07:00",
       "end": "2026-12-21T05:00:00-07:00",
-      "amounts": {
-       "type": "deterministic",
-       "water_in": 0.0,
-       "snow_in": 0.0,
-       "snow_in_regime": null
-      }
+      "amounts": null
      },
      {
       "start": "2026-12-21T05:00:00-07:00",
       "end": "2026-12-22T05:00:00-07:00",
       "amounts": {
        "type": "deterministic",
-       "water_in": 0.62,
-       "snow_in": 12.3,
+       "water_in": 0.65,
+       "snow_in": 12.7,
        "snow_in_regime": null
       }
      },
@@ -1459,8 +1484,8 @@
       "end": "2026-12-23T05:00:00-07:00",
       "amounts": {
        "type": "deterministic",
-       "water_in": 0.46,
-       "snow_in": 11.7,
+       "water_in": 0.38,
+       "snow_in": 9.6,
        "snow_in_regime": null
       }
      },
@@ -1576,27 +1601,22 @@
    },
    {
     "model": "GFS",
-    "cycle": "12/20 12z",
-    "init": "2026-12-20T05:00:00-07:00",
+    "cycle": "12/20 18z",
+    "init": "2026-12-20T11:00:00-07:00",
     "ensemble": false,
     "days": [
      {
       "start": "2026-12-20T05:00:00-07:00",
       "end": "2026-12-21T05:00:00-07:00",
-      "amounts": {
-       "type": "deterministic",
-       "water_in": 0.0,
-       "snow_in": 0.0,
-       "snow_in_regime": null
-      }
+      "amounts": null
      },
      {
       "start": "2026-12-21T05:00:00-07:00",
       "end": "2026-12-22T05:00:00-07:00",
       "amounts": {
        "type": "deterministic",
-       "water_in": 0.25,
-       "snow_in": 5.1,
+       "water_in": 0.27,
+       "snow_in": 5.6,
        "snow_in_regime": null
       }
      },
@@ -1605,8 +1625,8 @@
       "end": "2026-12-23T05:00:00-07:00",
       "amounts": {
        "type": "deterministic",
-       "water_in": 0.45,
-       "snow_in": 11.2,
+       "water_in": 0.44,
+       "snow_in": 10.9,
        "snow_in_regime": null
       }
      },
@@ -1615,8 +1635,8 @@
       "end": "2026-12-24T05:00:00-07:00",
       "amounts": {
        "type": "deterministic",
-       "water_in": 0.04,
-       "snow_in": 1.2,
+       "water_in": 0.03,
+       "snow_in": 0.9,
        "snow_in_regime": null
       }
      },
@@ -1625,8 +1645,8 @@
       "end": "2026-12-25T05:00:00-07:00",
       "amounts": {
        "type": "deterministic",
-       "water_in": 0.07,
-       "snow_in": 1.1,
+       "water_in": 0.04,
+       "snow_in": 0.7,
        "snow_in_regime": null
       }
      },
@@ -1635,8 +1655,8 @@
       "end": "2026-12-26T05:00:00-07:00",
       "amounts": {
        "type": "deterministic",
-       "water_in": 0.12,
-       "snow_in": 2.2,
+       "water_in": 0.02,
+       "snow_in": 0.4,
        "snow_in_regime": null
       }
      },
@@ -1963,8 +1983,8 @@
    },
    {
     "model": "ENS",
-    "cycle": "12/20 06z",
-    "init": "2026-12-19T23:00:00-07:00",
+    "cycle": "12/20 12z",
+    "init": "2026-12-20T05:00:00-07:00",
     "ensemble": true,
     "days": [
      {
@@ -1984,7 +2004,7 @@
        "type": "ensemble",
        "members_wet": 50,
        "members": 50,
-       "mean_water_in": 0.29
+       "mean_water_in": 0.28
       }
      },
      {
@@ -2012,35 +2032,60 @@
       "end": "2026-12-25T05:00:00-07:00",
       "amounts": {
        "type": "ensemble",
-       "members_wet": 1,
+       "members_wet": 0,
        "members": 50,
-       "mean_water_in": 0.01
+       "mean_water_in": 0.0
       }
      },
      {
       "start": "2026-12-25T05:00:00-07:00",
       "end": "2026-12-26T05:00:00-07:00",
-      "amounts": null
+      "amounts": {
+       "type": "ensemble",
+       "members_wet": 10,
+       "members": 50,
+       "mean_water_in": 0.06
+      }
      },
      {
       "start": "2026-12-26T05:00:00-07:00",
       "end": "2026-12-27T05:00:00-07:00",
-      "amounts": null
+      "amounts": {
+       "type": "ensemble",
+       "members_wet": 2,
+       "members": 50,
+       "mean_water_in": 0.01
+      }
      },
      {
       "start": "2026-12-27T05:00:00-07:00",
       "end": "2026-12-28T05:00:00-07:00",
-      "amounts": null
+      "amounts": {
+       "type": "ensemble",
+       "members_wet": 11,
+       "members": 50,
+       "mean_water_in": 0.06
+      }
      },
      {
       "start": "2026-12-28T05:00:00-07:00",
       "end": "2026-12-29T05:00:00-07:00",
-      "amounts": null
+      "amounts": {
+       "type": "ensemble",
+       "members_wet": 0,
+       "members": 50,
+       "mean_water_in": 0.0
+      }
      },
      {
       "start": "2026-12-29T05:00:00-07:00",
       "end": "2026-12-30T05:00:00-07:00",
-      "amounts": null
+      "amounts": {
+       "type": "ensemble",
+       "members_wet": 7,
+       "members": 50,
+       "mean_water_in": 0.03
+      }
      }
     ]
    }
@@ -2111,27 +2156,22 @@
    },
    {
     "model": "RRFS",
-    "cycle": "12/20 12z",
-    "init": "2026-12-20T05:00:00-07:00",
+    "cycle": "12/20 18z",
+    "init": "2026-12-20T11:00:00-07:00",
     "ensemble": false,
     "days": [
      {
       "start": "2026-12-20T05:00:00-07:00",
       "end": "2026-12-21T05:00:00-07:00",
-      "amounts": {
-       "type": "deterministic",
-       "water_in": 0.0,
-       "snow_in": 0.0,
-       "snow_in_regime": null
-      }
+      "amounts": null
      },
      {
       "start": "2026-12-21T05:00:00-07:00",
       "end": "2026-12-22T05:00:00-07:00",
       "amounts": {
        "type": "deterministic",
-       "water_in": 0.59,
-       "snow_in": 12.3,
+       "water_in": 0.6,
+       "snow_in": 12.2,
        "snow_in_regime": null
       }
      },
@@ -2140,8 +2180,8 @@
       "end": "2026-12-23T05:00:00-07:00",
       "amounts": {
        "type": "deterministic",
-       "water_in": 0.47,
-       "snow_in": 12.3,
+       "water_in": 0.38,
+       "snow_in": 9.9,
        "snow_in_regime": null
       }
      },
@@ -2257,27 +2297,22 @@
    },
    {
     "model": "GFS",
-    "cycle": "12/20 12z",
-    "init": "2026-12-20T05:00:00-07:00",
+    "cycle": "12/20 18z",
+    "init": "2026-12-20T11:00:00-07:00",
     "ensemble": false,
     "days": [
      {
       "start": "2026-12-20T05:00:00-07:00",
       "end": "2026-12-21T05:00:00-07:00",
-      "amounts": {
-       "type": "deterministic",
-       "water_in": 0.0,
-       "snow_in": 0.0,
-       "snow_in_regime": null
-      }
+      "amounts": null
      },
      {
       "start": "2026-12-21T05:00:00-07:00",
       "end": "2026-12-22T05:00:00-07:00",
       "amounts": {
        "type": "deterministic",
-       "water_in": 0.25,
-       "snow_in": 5.3,
+       "water_in": 0.26,
+       "snow_in": 5.6,
        "snow_in_regime": null
       }
      },
@@ -2286,8 +2321,8 @@
       "end": "2026-12-23T05:00:00-07:00",
       "amounts": {
        "type": "deterministic",
-       "water_in": 0.42,
-       "snow_in": 11.0,
+       "water_in": 0.41,
+       "snow_in": 10.7,
        "snow_in_regime": null
       }
      },
@@ -2296,8 +2331,8 @@
       "end": "2026-12-24T05:00:00-07:00",
       "amounts": {
        "type": "deterministic",
-       "water_in": 0.04,
-       "snow_in": 1.1,
+       "water_in": 0.03,
+       "snow_in": 0.8,
        "snow_in_regime": null
       }
      },
@@ -2306,8 +2341,8 @@
       "end": "2026-12-25T05:00:00-07:00",
       "amounts": {
        "type": "deterministic",
-       "water_in": 0.07,
-       "snow_in": 1.2,
+       "water_in": 0.05,
+       "snow_in": 0.8,
        "snow_in_regime": null
       }
      },
@@ -2316,8 +2351,8 @@
       "end": "2026-12-26T05:00:00-07:00",
       "amounts": {
        "type": "deterministic",
-       "water_in": 0.13,
-       "snow_in": 2.4,
+       "water_in": 0.02,
+       "snow_in": 0.4,
        "snow_in_regime": null
       }
      },
@@ -2644,8 +2679,8 @@
    },
    {
     "model": "ENS",
-    "cycle": "12/20 06z",
-    "init": "2026-12-19T23:00:00-07:00",
+    "cycle": "12/20 12z",
+    "init": "2026-12-20T05:00:00-07:00",
     "ensemble": true,
     "days": [
      {
@@ -2665,7 +2700,7 @@
        "type": "ensemble",
        "members_wet": 50,
        "members": 50,
-       "mean_water_in": 0.3
+       "mean_water_in": 0.29
       }
      },
      {
@@ -2695,33 +2730,58 @@
        "type": "ensemble",
        "members_wet": 0,
        "members": 50,
-       "mean_water_in": 0.01
+       "mean_water_in": 0.0
       }
      },
      {
       "start": "2026-12-25T05:00:00-07:00",
       "end": "2026-12-26T05:00:00-07:00",
-      "amounts": null
+      "amounts": {
+       "type": "ensemble",
+       "members_wet": 10,
+       "members": 50,
+       "mean_water_in": 0.06
+      }
      },
      {
       "start": "2026-12-26T05:00:00-07:00",
       "end": "2026-12-27T05:00:00-07:00",
-      "amounts": null
+      "amounts": {
+       "type": "ensemble",
+       "members_wet": 2,
+       "members": 50,
+       "mean_water_in": 0.01
+      }
      },
      {
       "start": "2026-12-27T05:00:00-07:00",
       "end": "2026-12-28T05:00:00-07:00",
-      "amounts": null
+      "amounts": {
+       "type": "ensemble",
+       "members_wet": 12,
+       "members": 50,
+       "mean_water_in": 0.06
+      }
      },
      {
       "start": "2026-12-28T05:00:00-07:00",
       "end": "2026-12-29T05:00:00-07:00",
-      "amounts": null
+      "amounts": {
+       "type": "ensemble",
+       "members_wet": 0,
+       "members": 50,
+       "mean_water_in": 0.0
+      }
      },
      {
       "start": "2026-12-29T05:00:00-07:00",
       "end": "2026-12-30T05:00:00-07:00",
-      "amounts": null
+      "amounts": {
+       "type": "ensemble",
+       "members_wet": 9,
+       "members": 50,
+       "mean_water_in": 0.04
+      }
      }
     ]
    }
@@ -2792,27 +2852,22 @@
    },
    {
     "model": "RRFS",
-    "cycle": "12/20 12z",
-    "init": "2026-12-20T05:00:00-07:00",
+    "cycle": "12/20 18z",
+    "init": "2026-12-20T11:00:00-07:00",
     "ensemble": false,
     "days": [
      {
       "start": "2026-12-20T05:00:00-07:00",
       "end": "2026-12-21T05:00:00-07:00",
-      "amounts": {
-       "type": "deterministic",
-       "water_in": 0.0,
-       "snow_in": 0.0,
-       "snow_in_regime": null
-      }
+      "amounts": null
      },
      {
       "start": "2026-12-21T05:00:00-07:00",
       "end": "2026-12-22T05:00:00-07:00",
       "amounts": {
        "type": "deterministic",
-       "water_in": 0.46,
-       "snow_in": 9.3,
+       "water_in": 0.45,
+       "snow_in": 9.0,
        "snow_in_regime": null
       }
      },
@@ -2821,8 +2876,8 @@
       "end": "2026-12-23T05:00:00-07:00",
       "amounts": {
        "type": "deterministic",
-       "water_in": 0.36,
-       "snow_in": 9.3,
+       "water_in": 0.33,
+       "snow_in": 8.6,
        "snow_in_regime": null
       }
      },
@@ -2938,27 +2993,22 @@
    },
    {
     "model": "GFS",
-    "cycle": "12/20 12z",
-    "init": "2026-12-20T05:00:00-07:00",
+    "cycle": "12/20 18z",
+    "init": "2026-12-20T11:00:00-07:00",
     "ensemble": false,
     "days": [
      {
       "start": "2026-12-20T05:00:00-07:00",
       "end": "2026-12-21T05:00:00-07:00",
-      "amounts": {
-       "type": "deterministic",
-       "water_in": 0.0,
-       "snow_in": 0.0,
-       "snow_in_regime": null
-      }
+      "amounts": null
      },
      {
       "start": "2026-12-21T05:00:00-07:00",
       "end": "2026-12-22T05:00:00-07:00",
       "amounts": {
        "type": "deterministic",
-       "water_in": 0.25,
-       "snow_in": 5.3,
+       "water_in": 0.27,
+       "snow_in": 5.6,
        "snow_in_regime": null
       }
      },
@@ -2968,7 +3018,7 @@
       "amounts": {
        "type": "deterministic",
        "water_in": 0.42,
-       "snow_in": 10.7,
+       "snow_in": 10.6,
        "snow_in_regime": null
       }
      },
@@ -2977,8 +3027,8 @@
       "end": "2026-12-24T05:00:00-07:00",
       "amounts": {
        "type": "deterministic",
-       "water_in": 0.03,
-       "snow_in": 0.9,
+       "water_in": 0.02,
+       "snow_in": 0.7,
        "snow_in_regime": null
       }
      },
@@ -2987,8 +3037,8 @@
       "end": "2026-12-25T05:00:00-07:00",
       "amounts": {
        "type": "deterministic",
-       "water_in": 0.07,
-       "snow_in": 1.2,
+       "water_in": 0.05,
+       "snow_in": 0.8,
        "snow_in_regime": null
       }
      },
@@ -2997,8 +3047,8 @@
       "end": "2026-12-26T05:00:00-07:00",
       "amounts": {
        "type": "deterministic",
-       "water_in": 0.12,
-       "snow_in": 2.3,
+       "water_in": 0.03,
+       "snow_in": 0.5,
        "snow_in_regime": null
       }
      },
@@ -3325,8 +3375,8 @@
    },
    {
     "model": "ENS",
-    "cycle": "12/20 06z",
-    "init": "2026-12-19T23:00:00-07:00",
+    "cycle": "12/20 12z",
+    "init": "2026-12-20T05:00:00-07:00",
     "ensemble": true,
     "days": [
      {
@@ -3346,7 +3396,7 @@
        "type": "ensemble",
        "members_wet": 50,
        "members": 50,
-       "mean_water_in": 0.3
+       "mean_water_in": 0.29
       }
      },
      {
@@ -3354,9 +3404,9 @@
       "end": "2026-12-23T05:00:00-07:00",
       "amounts": {
        "type": "ensemble",
-       "members_wet": 28,
+       "members_wet": 33,
        "members": 50,
-       "mean_water_in": 0.12
+       "mean_water_in": 0.11
       }
      },
      {
@@ -3374,35 +3424,60 @@
       "end": "2026-12-25T05:00:00-07:00",
       "amounts": {
        "type": "ensemble",
-       "members_wet": 1,
+       "members_wet": 0,
        "members": 50,
-       "mean_water_in": 0.01
+       "mean_water_in": 0.0
       }
      },
      {
       "start": "2026-12-25T05:00:00-07:00",
       "end": "2026-12-26T05:00:00-07:00",
-      "amounts": null
+      "amounts": {
+       "type": "ensemble",
+       "members_wet": 9,
+       "members": 50,
+       "mean_water_in": 0.06
+      }
      },
      {
       "start": "2026-12-26T05:00:00-07:00",
       "end": "2026-12-27T05:00:00-07:00",
-      "amounts": null
+      "amounts": {
+       "type": "ensemble",
+       "members_wet": 2,
+       "members": 50,
+       "mean_water_in": 0.01
+      }
      },
      {
       "start": "2026-12-27T05:00:00-07:00",
       "end": "2026-12-28T05:00:00-07:00",
-      "amounts": null
+      "amounts": {
+       "type": "ensemble",
+       "members_wet": 11,
+       "members": 50,
+       "mean_water_in": 0.06
+      }
      },
      {
       "start": "2026-12-28T05:00:00-07:00",
       "end": "2026-12-29T05:00:00-07:00",
-      "amounts": null
+      "amounts": {
+       "type": "ensemble",
+       "members_wet": 0,
+       "members": 50,
+       "mean_water_in": 0.0
+      }
      },
      {
       "start": "2026-12-29T05:00:00-07:00",
       "end": "2026-12-30T05:00:00-07:00",
-      "amounts": null
+      "amounts": {
+       "type": "ensemble",
+       "members_wet": 9,
+       "members": 50,
+       "mean_water_in": 0.04
+      }
      }
     ]
    }
