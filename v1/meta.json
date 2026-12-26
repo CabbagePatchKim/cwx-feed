@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated": "2026-12-26T08:40:12.838949-07:00",
+ "generated": "2026-12-26T14:43:40.099029-07:00",
  "code_version": "v2.2.1",
  "timezone": "America/Denver",
  "units": {
@@ -41,8 +41,8 @@
  "models": [
   {
    "model": "ENS",
-   "cycle": "12/26 06z",
-   "init": "2026-12-25T23:00:00-07:00"
+   "cycle": "12/26 12z",
+   "init": "2026-12-26T05:00:00-07:00"
   },
   {
    "model": "GDPS",
@@ -51,23 +51,23 @@
   },
   {
    "model": "GEFS",
-   "cycle": "12/26 06z",
-   "init": "2026-12-25T23:00:00-07:00"
-  },
-  {
-   "model": "GFS",
-   "cycle": "12/26 06z",
-   "init": "2026-12-25T23:00:00-07:00"
-  },
-  {
-   "model": "HRRR",
    "cycle": "12/26 12z",
    "init": "2026-12-26T05:00:00-07:00"
   },
   {
+   "model": "GFS",
+   "cycle": "12/26 12z",
+   "init": "2026-12-26T05:00:00-07:00"
+  },
+  {
+   "model": "HRRR",
+   "cycle": "12/26 18z",
+   "init": "2026-12-26T11:00:00-07:00"
+  },
+  {
    "model": "IFS",
-   "cycle": "12/26 06z",
-   "init": "2026-12-25T23:00:00-07:00"
+   "cycle": "12/26 12z",
+   "init": "2026-12-26T05:00:00-07:00"
   },
   {
    "model": "RDPS",
@@ -76,11 +76,14 @@
   },
   {
    "model": "RRFS",
-   "cycle": "12/26 12z",
-   "init": "2026-12-26T05:00:00-07:00"
+   "cycle": "12/26 18z",
+   "init": "2026-12-26T11:00:00-07:00"
   }
  ],
- "warnings": [],
+ "warnings": [
+  "WARNING RDPS: 1 of its last 8 runs missing (latest missing 12/26 12z (0500 MST)); newest archived 12/26 06z (2300 MST), 16 h old",
+  "WARNING GDPS: 1 of its last 8 runs missing (latest missing 12/26 12z (0500 MST)); newest archived 12/26 00z (1700 MST), 22 h old"
+ ],
  "disclaimer": "Experimental, automated model guidance for the Cottonwood Canyons. Not an official forecast; check the NWS and the Utah Avalanche Center before heading out.",
  "credits": [
   "NOAA/NCEP (HRRR, NAM, GFS, GEFS) via NOAA Open Data Dissemination",
