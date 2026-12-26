@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
- "generated": "2026-12-25T20:08:43.902655-07:00",
- "code_version": "v2.0.0",
+ "generated": "2026-12-25T21:36:31.123183-07:00",
+ "code_version": "v2.1.0",
  "timezone": "America/Denver",
  "units": {
   "water": "in",
@@ -41,8 +41,8 @@
  "models": [
   {
    "model": "ENS",
-   "cycle": "12/25 12z",
-   "init": "2026-12-25T05:00:00-07:00"
+   "cycle": "12/25 18z",
+   "init": "2026-12-25T11:00:00-07:00"
   },
   {
    "model": "GDPS",
@@ -76,8 +76,8 @@
   },
   {
    "model": "RRFS",
-   "cycle": "12/25 18z",
-   "init": "2026-12-25T11:00:00-07:00"
+   "cycle": "12/26 00z",
+   "init": "2026-12-25T17:00:00-07:00"
   }
  ],
  "warnings": [],
