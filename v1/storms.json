@@ -1,22 +1,22 @@
 {
  "schema_version": 1,
- "generated": "2026-12-31T08:59:22.729487-07:00",
+ "generated": "2026-12-31T15:21:27.708975-07:00",
  "snow_regime_adjusted": false,
  "storms": [
   {
    "id": "2026123018",
-   "start": "2026-12-30T23:00:00-07:00",
+   "start": "2026-12-31T05:00:00-07:00",
    "end": "2027-01-02T23:00:00-07:00",
-   "hours": 72,
+   "hours": 66,
    "window_from": {
-    "model": "RDPS",
-    "cycle": "12/31 06z",
-    "init": "2026-12-30T23:00:00-07:00"
+    "model": "IFS",
+    "cycle": "12/31 12z",
+    "init": "2026-12-31T05:00:00-07:00"
    },
    "notes": [
     {
      "label": "note",
-     "text": "GDPS starts 3 h earlier; IFS ends 3 h later; RRFS ends 3 h later; GFS ends 6 h later; GDPS ends 3 h later"
+     "text": "RRFS ends 3 h later; GFS ends 9 h later; GDPS ends 3 h later; RDPS ends 3 h later"
     },
     {
      "label": "flow (RRFS)",
@@ -32,23 +32,23 @@
     },
     {
      "label": "models disagree",
-     "text": "GDPS shows 2 separate periods: Wed 12/30 2000 MST-Fri 01/01 0500 MST; Sat 01/02 1100 MST-Sun 01/03 0200 MST | GFS shows 2 separate periods: Wed 12/30 2300 MST-Fri 01/01 1100 MST; Sat 01/02 0500 MST-Sun 01/03 0500 MST | HRRR shows 2 separate periods: Thu 12/31 0500 MST-Thu 12/31 2200 MST; Sat 01/02 0100 MST-Sat 01/02 0500 MST | IFS shows 2 separate periods: Wed 12/30 2300 MST-Fri 01/01 0800 MST; Sat 01/02 0200 MST-Sun 01/03 0200 MST | RRFS shows 2 separate periods: Thu 12/31 0800 MST-Fri 01/01 0600 MST; Sat 01/02 0400 MST-Sun 01/03 0200 MST"
+     "text": "GDPS shows 2 separate periods: Thu 12/31 0500 MST-Fri 01/01 0800 MST; Sat 01/02 0800 MST-Sun 01/03 0200 MST | GFS shows 2 separate periods: Thu 12/31 0500 MST-Fri 01/01 0800 MST; Sat 01/02 0500 MST-Sun 01/03 0800 MST | HRRR shows 2 separate periods: Thu 12/31 1100 MST-Thu 12/31 2200 MST; Sat 01/02 0000 MST-Sat 01/02 1100 MST | RDPS shows 2 separate periods: Thu 12/31 0500 MST-Fri 01/01 1100 MST; Sat 01/02 0800 MST-Sun 01/03 0200 MST | RRFS shows 2 separate periods: Thu 12/31 1100 MST-Fri 01/01 0600 MST; Sat 01/02 0400 MST-Sun 01/03 0200 MST"
     }
    ],
    "models": [
     {
      "model": "HRRR",
-     "cycle": "12/31 12z",
-     "init": "2026-12-31T05:00:00-07:00",
+     "cycle": "12/31 18z",
+     "init": "2026-12-31T11:00:00-07:00",
      "covers_full_storm": false,
-     "run_ends": "2027-01-02T05:00:00-07:00",
+     "run_ends": "2027-01-02T11:00:00-07:00",
      "snow_level_ft": {
       "start": 9300,
       "end": 9300,
       "start_below_ground": true,
       "end_below_ground": true
      },
-     "flow": "SW warm -3C 100%",
+     "flow": "SW warm -3C 41% -> S/E warm -4C 59%",
      "modes": "frontal 100%",
      "points": {
       "alta": null,
@@ -60,17 +60,17 @@
     },
     {
      "model": "RRFS",
-     "cycle": "12/31 12z",
-     "init": "2026-12-31T05:00:00-07:00",
+     "cycle": "12/31 18z",
+     "init": "2026-12-31T11:00:00-07:00",
      "covers_full_storm": false,
-     "run_ends": "2027-01-03T17:00:00-07:00",
+     "run_ends": "2027-01-03T23:00:00-07:00",
      "snow_level_ft": {
       "start": 9300,
       "end": 9300,
       "start_below_ground": true,
       "end_below_ground": true
      },
-     "flow": "SW warm -4C 65% -> S/E mild -5C 14% -> NW mild -7C 22%",
+     "flow": "SW warm -4C 44% -> SW mild -4C 16% -> S/E mild -5C 14% -> NW mild -8C 27%",
      "modes": "frontal 100%",
      "points": {
       "alta": null,
@@ -82,198 +82,198 @@
     },
     {
      "model": "RDPS",
-     "cycle": "12/31 06z",
-     "init": "2026-12-30T23:00:00-07:00",
+     "cycle": "12/31 12z",
+     "init": "2026-12-31T05:00:00-07:00",
      "covers_full_storm": true,
-     "run_ends": "2027-01-03T11:00:00-07:00",
+     "run_ends": "2027-01-03T17:00:00-07:00",
      "snow_level_ft": {
       "start": 8800,
       "end": 8800,
       "start_below_ground": true,
       "end_below_ground": true
      },
-     "flow": "SW warm -3C 86% -> S/E warm -3C 4% -> SW mild -5C 7% -> NW mild -10C 4%",
+     "flow": "SW warm -3C 80% -> S/E warm -4C 4% -> SW mild -4C 7% -> W mild -7C 8%",
      "modes": "frontal 100%",
      "points": {
       "alta": {
        "type": "deterministic",
-       "water_in": 2.79,
-       "snow_in": 36.8,
+       "water_in": 2.99,
+       "snow_in": 39.5,
        "snow_in_regime": null
       },
       "snowbird": {
        "type": "deterministic",
-       "water_in": 2.71,
-       "snow_in": 32.8,
+       "water_in": 2.98,
+       "snow_in": 35.9,
        "snow_in_regime": null
       },
       "solitude": {
        "type": "deterministic",
-       "water_in": 2.22,
-       "snow_in": 25.3,
+       "water_in": 2.35,
+       "snow_in": 26.7,
        "snow_in_regime": null
       },
       "brighton": {
        "type": "deterministic",
-       "water_in": 2.66,
-       "snow_in": 34.6,
+       "water_in": 2.79,
+       "snow_in": 36.2,
        "snow_in_regime": null
       },
       "park_city": {
        "type": "deterministic",
-       "water_in": 1.71,
-       "snow_in": 21.9,
+       "water_in": 1.84,
+       "snow_in": 23.4,
        "snow_in_regime": null
       }
      }
     },
     {
      "model": "GFS",
-     "cycle": "12/31 06z",
-     "init": "2026-12-30T23:00:00-07:00",
+     "cycle": "12/31 12z",
+     "init": "2026-12-31T05:00:00-07:00",
      "covers_full_storm": true,
-     "run_ends": "2027-01-06T23:00:00-07:00",
+     "run_ends": "2027-01-07T05:00:00-07:00",
      "snow_level_ft": {
       "start": 6800,
       "end": 6800,
       "start_below_ground": true,
       "end_below_ground": true
      },
-     "flow": "SW mild -4C 10% -> SW warm -4C 61% -> S/E warm -3C 2% -> SW mild -5C 28%",
+     "flow": "SW warm -3C 59% -> S/E warm -3C 3% -> SW mild -6C 39%",
      "modes": "frontal 100%",
      "points": {
       "alta": {
        "type": "deterministic",
-       "water_in": 1.42,
-       "snow_in": 20.1,
+       "water_in": 1.05,
+       "snow_in": 14.9,
        "snow_in_regime": null
       },
       "snowbird": {
        "type": "deterministic",
-       "water_in": 1.39,
-       "snow_in": 18.7,
+       "water_in": 1.03,
+       "snow_in": 13.9,
        "snow_in_regime": null
       },
       "solitude": {
        "type": "deterministic",
-       "water_in": 1.39,
-       "snow_in": 18.4,
+       "water_in": 1.02,
+       "snow_in": 13.5,
        "snow_in_regime": null
       },
       "brighton": {
        "type": "deterministic",
-       "water_in": 1.53,
-       "snow_in": 21.4,
+       "water_in": 1.11,
+       "snow_in": 15.6,
        "snow_in_regime": null
       },
       "park_city": {
        "type": "deterministic",
-       "water_in": 1.5,
-       "snow_in": 20.6,
+       "water_in": 1.09,
+       "snow_in": 14.9,
        "snow_in_regime": null
       }
      }
     },
     {
      "model": "GDPS",
-     "cycle": "12/31 00z",
-     "init": "2026-12-30T17:00:00-07:00",
+     "cycle": "12/31 12z",
+     "init": "2026-12-31T05:00:00-07:00",
      "covers_full_storm": true,
-     "run_ends": "2027-01-06T17:00:00-07:00",
+     "run_ends": "2027-01-07T05:00:00-07:00",
      "snow_level_ft": {
       "start": 7500,
       "end": 7400,
       "start_below_ground": true,
       "end_below_ground": true
      },
-     "flow": "SW mild -4C 11% -> SW warm -3C 52% -> S/E warm -3C 8% -> SW mild -5C 9% -> W mild -10C 20%",
+     "flow": "SW warm -3C 72% -> S/E mild -5C 5% -> NW mild -7C 24%",
      "modes": "frontal 100%",
      "points": {
       "alta": {
        "type": "deterministic",
-       "water_in": 1.85,
-       "snow_in": 26.9,
+       "water_in": 1.82,
+       "snow_in": 25.7,
        "snow_in_regime": null
       },
       "snowbird": {
        "type": "deterministic",
-       "water_in": 1.66,
-       "snow_in": 22.7,
+       "water_in": 1.65,
+       "snow_in": 21.9,
        "snow_in_regime": null
       },
       "solitude": {
        "type": "deterministic",
        "water_in": 1.96,
-       "snow_in": 25.0,
+       "snow_in": 24.6,
        "snow_in_regime": null
       },
       "brighton": {
        "type": "deterministic",
-       "water_in": 2.05,
-       "snow_in": 28.5,
+       "water_in": 1.97,
+       "snow_in": 26.9,
        "snow_in_regime": null
       },
       "park_city": {
        "type": "deterministic",
-       "water_in": 1.57,
-       "snow_in": 20.8,
+       "water_in": 1.53,
+       "snow_in": 20.0,
        "snow_in_regime": null
       }
      }
     },
     {
      "model": "IFS",
-     "cycle": "12/31 06z",
-     "init": "2026-12-30T23:00:00-07:00",
+     "cycle": "12/31 12z",
+     "init": "2026-12-31T05:00:00-07:00",
      "covers_full_storm": true,
-     "run_ends": "2027-01-05T23:00:00-07:00",
+     "run_ends": "2027-01-07T05:00:00-07:00",
      "snow_level_ft": {
       "start": 7100,
       "end": 7100,
       "start_below_ground": true,
       "end_below_ground": true
      },
-     "flow": "SW warm -3C 41% -> S/E warm -3C 16% -> SW mild -5C 23% -> NW mild -10C 19%",
+     "flow": "SW warm -3C 48% -> S/E warm -2C 10% -> SW mild -5C 21% -> NW mild -9C 22%",
      "modes": "frontal 100%",
      "points": {
       "alta": {
        "type": "deterministic",
-       "water_in": 1.34,
-       "snow_in": 20.2,
+       "water_in": 1.23,
+       "snow_in": 18.5,
        "snow_in_regime": null
       },
       "snowbird": {
        "type": "deterministic",
-       "water_in": 1.32,
-       "snow_in": 18.8,
+       "water_in": 1.24,
+       "snow_in": 17.6,
        "snow_in_regime": null
       },
       "solitude": {
        "type": "deterministic",
-       "water_in": 1.4,
-       "snow_in": 19.5,
+       "water_in": 1.25,
+       "snow_in": 17.2,
        "snow_in_regime": null
       },
       "brighton": {
        "type": "deterministic",
-       "water_in": 1.38,
-       "snow_in": 20.3,
+       "water_in": 1.2,
+       "snow_in": 17.6,
        "snow_in_regime": null
       },
       "park_city": {
        "type": "deterministic",
-       "water_in": 1.44,
-       "snow_in": 20.5,
+       "water_in": 1.21,
+       "snow_in": 17.0,
        "snow_in_regime": null
       }
      }
     },
     {
      "model": "GEFS",
-     "cycle": "12/31 06z",
-     "init": "2026-12-30T23:00:00-07:00",
+     "cycle": "12/31 12z",
+     "init": "2026-12-31T05:00:00-07:00",
      "covers_full_storm": true,
-     "run_ends": "2027-01-06T23:00:00-07:00",
+     "run_ends": "2027-01-07T05:00:00-07:00",
      "snow_level_ft": null,
      "flow": null,
      "modes": null,
@@ -282,40 +282,40 @@
        "type": "ensemble",
        "members_wet": 31,
        "members": 31,
-       "mean_water_in": 0.95
+       "mean_water_in": 0.72
       },
       "snowbird": {
        "type": "ensemble",
        "members_wet": 31,
        "members": 31,
-       "mean_water_in": 0.95
+       "mean_water_in": 0.72
       },
       "solitude": {
        "type": "ensemble",
        "members_wet": 31,
        "members": 31,
-       "mean_water_in": 0.95
+       "mean_water_in": 0.72
       },
       "brighton": {
        "type": "ensemble",
        "members_wet": 31,
        "members": 31,
-       "mean_water_in": 0.95
+       "mean_water_in": 0.72
       },
       "park_city": {
        "type": "ensemble",
        "members_wet": 31,
        "members": 31,
-       "mean_water_in": 0.95
+       "mean_water_in": 0.72
       }
      }
     },
     {
      "model": "ENS",
-     "cycle": "12/31 06z",
-     "init": "2026-12-30T23:00:00-07:00",
+     "cycle": "12/31 12z",
+     "init": "2026-12-31T05:00:00-07:00",
      "covers_full_storm": true,
-     "run_ends": "2027-01-05T17:00:00-07:00",
+     "run_ends": "2027-01-07T05:00:00-07:00",
      "snow_level_ft": null,
      "flow": null,
      "modes": null,
@@ -324,31 +324,31 @@
        "type": "ensemble",
        "members_wet": 50,
        "members": 50,
-       "mean_water_in": 1.19
+       "mean_water_in": 1.12
       },
       "snowbird": {
        "type": "ensemble",
        "members_wet": 50,
        "members": 50,
-       "mean_water_in": 1.17
+       "mean_water_in": 1.12
       },
       "solitude": {
        "type": "ensemble",
        "members_wet": 50,
        "members": 50,
-       "mean_water_in": 1.22
+       "mean_water_in": 1.15
       },
       "brighton": {
        "type": "ensemble",
        "members_wet": 50,
        "members": 50,
-       "mean_water_in": 1.22
+       "mean_water_in": 1.13
       },
       "park_city": {
        "type": "ensemble",
        "members_wet": 50,
        "members": 50,
-       "mean_water_in": 1.26
+       "mean_water_in": 1.16
       }
      }
     }
@@ -356,21 +356,25 @@
   },
   {
    "id": "2027010412",
-   "start": "2027-01-03T20:00:00-07:00",
-   "end": "2027-01-04T08:00:00-07:00",
+   "start": "2027-01-03T17:00:00-07:00",
+   "end": "2027-01-04T05:00:00-07:00",
    "hours": 12,
    "window_from": {
-    "model": "GDPS",
-    "cycle": "12/31 00z",
-    "init": "2026-12-30T17:00:00-07:00"
+    "model": "IFS",
+    "cycle": "12/31 12z",
+    "init": "2026-12-31T05:00:00-07:00"
    },
    "notes": [
     {
-     "label": "flow (GDPS)",
-     "text": "SW mild -8C 55% -> W mild -10C 45%"
+     "label": "note",
+     "text": "GDPS ends 3 h later"
     },
     {
-     "label": "modes (GDPS)",
+     "label": "flow (IFS)",
+     "text": "W mild -8C 100%"
+    },
+    {
+     "label": "modes (IFS)",
      "text": "frontal 100%"
     },
     {
@@ -380,14 +384,125 @@
    ],
    "models": [
     {
-     "model": "GFS",
-     "cycle": "12/31 06z",
-     "init": "2026-12-30T23:00:00-07:00",
-     "covers_full_storm": true,
-     "run_ends": "2027-01-06T23:00:00-07:00",
+     "model": "RRFS",
+     "cycle": "12/31 18z",
+     "init": "2026-12-31T11:00:00-07:00",
+     "covers_full_storm": false,
+     "run_ends": "2027-01-03T23:00:00-07:00",
      "snow_level_ft": {
-      "start": 6800,
-      "end": 6800,
+      "start": 9300,
+      "end": 9300,
+      "start_below_ground": true,
+      "end_below_ground": true
+     },
+     "flow": "NW mild -10C 100%",
+     "modes": "frontal 100%",
+     "points": {
+      "alta": null,
+      "snowbird": null,
+      "solitude": null,
+      "brighton": null,
+      "park_city": null
+     }
+    },
+    {
+     "model": "GFS",
+     "cycle": "12/31 12z",
+     "init": "2026-12-31T05:00:00-07:00",
+     "covers_full_storm": true,
+     "run_ends": "2027-01-07T05:00:00-07:00",
+     "snow_level_ft": null,
+     "flow": null,
+     "modes": null,
+     "points": {
+      "alta": {
+       "type": "deterministic",
+       "water_in": 0.01,
+       "snow_in": 0.2,
+       "snow_in_regime": null
+      },
+      "snowbird": {
+       "type": "deterministic",
+       "water_in": 0.01,
+       "snow_in": 0.2,
+       "snow_in_regime": null
+      },
+      "solitude": {
+       "type": "deterministic",
+       "water_in": 0.01,
+       "snow_in": 0.2,
+       "snow_in_regime": null
+      },
+      "brighton": {
+       "type": "deterministic",
+       "water_in": 0.01,
+       "snow_in": 0.2,
+       "snow_in_regime": null
+      },
+      "park_city": {
+       "type": "deterministic",
+       "water_in": 0.01,
+       "snow_in": 0.2,
+       "snow_in_regime": null
+      }
+     }
+    },
+    {
+     "model": "GDPS",
+     "cycle": "12/31 12z",
+     "init": "2026-12-31T05:00:00-07:00",
+     "covers_full_storm": true,
+     "run_ends": "2027-01-07T05:00:00-07:00",
+     "snow_level_ft": {
+      "start": 7400,
+      "end": 7400,
+      "start_below_ground": true,
+      "end_below_ground": true
+     },
+     "flow": "W mild -9C 100%",
+     "modes": "frontal 100%",
+     "points": {
+      "alta": {
+       "type": "deterministic",
+       "water_in": 0.22,
+       "snow_in": 4.0,
+       "snow_in_regime": null
+      },
+      "snowbird": {
+       "type": "deterministic",
+       "water_in": 0.19,
+       "snow_in": 3.3,
+       "snow_in_regime": null
+      },
+      "solitude": {
+       "type": "deterministic",
+       "water_in": 0.3,
+       "snow_in": 5.2,
+       "snow_in_regime": null
+      },
+      "brighton": {
+       "type": "deterministic",
+       "water_in": 0.25,
+       "snow_in": 4.5,
+       "snow_in_regime": null
+      },
+      "park_city": {
+       "type": "deterministic",
+       "water_in": 0.2,
+       "snow_in": 3.5,
+       "snow_in_regime": null
+      }
+     }
+    },
+    {
+     "model": "IFS",
+     "cycle": "12/31 12z",
+     "init": "2026-12-31T05:00:00-07:00",
+     "covers_full_storm": true,
+     "run_ends": "2027-01-07T05:00:00-07:00",
+     "snow_level_ft": {
+      "start": 7100,
+      "end": 7100,
       "start_below_ground": true,
       "end_below_ground": true
      },
@@ -396,414 +511,118 @@
      "points": {
       "alta": {
        "type": "deterministic",
-       "water_in": 0.17,
-       "snow_in": 3.0,
-       "snow_in_regime": null
-      },
-      "snowbird": {
-       "type": "deterministic",
-       "water_in": 0.17,
-       "snow_in": 2.9,
-       "snow_in_regime": null
-      },
-      "solitude": {
-       "type": "deterministic",
-       "water_in": 0.17,
-       "snow_in": 2.8,
-       "snow_in_regime": null
-      },
-      "brighton": {
-       "type": "deterministic",
-       "water_in": 0.17,
-       "snow_in": 3.0,
-       "snow_in_regime": null
-      },
-      "park_city": {
-       "type": "deterministic",
-       "water_in": 0.17,
-       "snow_in": 2.9,
-       "snow_in_regime": null
-      }
-     }
-    },
-    {
-     "model": "GDPS",
-     "cycle": "12/31 00z",
-     "init": "2026-12-30T17:00:00-07:00",
-     "covers_full_storm": true,
-     "run_ends": "2027-01-06T17:00:00-07:00",
-     "snow_level_ft": {
-      "start": 7500,
-      "end": 7400,
-      "start_below_ground": true,
-      "end_below_ground": true
-     },
-     "flow": "SW mild -8C 55% -> W mild -10C 45%",
-     "modes": "frontal 100%",
-     "points": {
-      "alta": {
-       "type": "deterministic",
-       "water_in": 0.52,
-       "snow_in": 9.5,
-       "snow_in_regime": null
-      },
-      "snowbird": {
-       "type": "deterministic",
-       "water_in": 0.47,
-       "snow_in": 8.1,
-       "snow_in_regime": null
-      },
-      "solitude": {
-       "type": "deterministic",
-       "water_in": 0.59,
-       "snow_in": 10.2,
-       "snow_in_regime": null
-      },
-      "brighton": {
-       "type": "deterministic",
-       "water_in": 0.55,
-       "snow_in": 10.0,
-       "snow_in_regime": null
-      },
-      "park_city": {
-       "type": "deterministic",
-       "water_in": 0.39,
-       "snow_in": 6.8,
-       "snow_in_regime": null
-      }
-     }
-    },
-    {
-     "model": "IFS",
-     "cycle": "12/31 06z",
-     "init": "2026-12-30T23:00:00-07:00",
-     "covers_full_storm": true,
-     "run_ends": "2027-01-05T23:00:00-07:00",
-     "snow_level_ft": {
-      "start": 7100,
-      "end": 7100,
-      "start_below_ground": true,
-      "end_below_ground": true
-     },
-     "flow": "SW mild -7C 100%",
-     "modes": "frontal 100%",
-     "points": {
-      "alta": {
-       "type": "deterministic",
-       "water_in": 0.1,
-       "snow_in": 1.7,
-       "snow_in_regime": null
-      },
-      "snowbird": {
-       "type": "deterministic",
-       "water_in": 0.1,
-       "snow_in": 1.6,
-       "snow_in_regime": null
-      },
-      "solitude": {
-       "type": "deterministic",
-       "water_in": 0.11,
-       "snow_in": 1.7,
-       "snow_in_regime": null
-      },
-      "brighton": {
-       "type": "deterministic",
-       "water_in": 0.11,
-       "snow_in": 1.9,
-       "snow_in_regime": null
-      },
-      "park_city": {
-       "type": "deterministic",
        "water_in": 0.12,
        "snow_in": 2.0,
        "snow_in_regime": null
+      },
+      "snowbird": {
+       "type": "deterministic",
+       "water_in": 0.11,
+       "snow_in": 1.9,
+       "snow_in_regime": null
+      },
+      "solitude": {
+       "type": "deterministic",
+       "water_in": 0.12,
+       "snow_in": 2.1,
+       "snow_in_regime": null
+      },
+      "brighton": {
+       "type": "deterministic",
+       "water_in": 0.13,
+       "snow_in": 2.3,
+       "snow_in_regime": null
+      },
+      "park_city": {
+       "type": "deterministic",
+       "water_in": 0.13,
+       "snow_in": 2.3,
+       "snow_in_regime": null
       }
      }
     },
     {
      "model": "GEFS",
-     "cycle": "12/31 06z",
-     "init": "2026-12-30T23:00:00-07:00",
+     "cycle": "12/31 12z",
+     "init": "2026-12-31T05:00:00-07:00",
      "covers_full_storm": true,
-     "run_ends": "2027-01-06T23:00:00-07:00",
+     "run_ends": "2027-01-07T05:00:00-07:00",
      "snow_level_ft": null,
      "flow": null,
      "modes": null,
      "points": {
       "alta": {
        "type": "ensemble",
-       "members_wet": 17,
+       "members_wet": 14,
        "members": 31,
-       "mean_water_in": 0.15
+       "mean_water_in": 0.13
       },
       "snowbird": {
        "type": "ensemble",
-       "members_wet": 17,
+       "members_wet": 14,
        "members": 31,
-       "mean_water_in": 0.15
+       "mean_water_in": 0.13
       },
       "solitude": {
        "type": "ensemble",
-       "members_wet": 17,
+       "members_wet": 14,
        "members": 31,
-       "mean_water_in": 0.15
+       "mean_water_in": 0.13
       },
       "brighton": {
        "type": "ensemble",
-       "members_wet": 17,
+       "members_wet": 14,
        "members": 31,
-       "mean_water_in": 0.15
+       "mean_water_in": 0.13
       },
       "park_city": {
        "type": "ensemble",
-       "members_wet": 17,
+       "members_wet": 14,
        "members": 31,
-       "mean_water_in": 0.15
+       "mean_water_in": 0.13
       }
      }
     },
     {
      "model": "ENS",
-     "cycle": "12/31 06z",
-     "init": "2026-12-30T23:00:00-07:00",
+     "cycle": "12/31 12z",
+     "init": "2026-12-31T05:00:00-07:00",
      "covers_full_storm": true,
-     "run_ends": "2027-01-05T17:00:00-07:00",
+     "run_ends": "2027-01-07T05:00:00-07:00",
      "snow_level_ft": null,
      "flow": null,
      "modes": null,
      "points": {
       "alta": {
        "type": "ensemble",
-       "members_wet": 18,
+       "members_wet": 32,
        "members": 50,
-       "mean_water_in": 0.09
+       "mean_water_in": 0.14
       },
       "snowbird": {
        "type": "ensemble",
-       "members_wet": 18,
+       "members_wet": 32,
        "members": 50,
-       "mean_water_in": 0.09
+       "mean_water_in": 0.14
       },
       "solitude": {
        "type": "ensemble",
-       "members_wet": 18,
+       "members_wet": 32,
        "members": 50,
-       "mean_water_in": 0.09
+       "mean_water_in": 0.14
       },
       "brighton": {
        "type": "ensemble",
-       "members_wet": 21,
+       "members_wet": 33,
        "members": 50,
-       "mean_water_in": 0.1
+       "mean_water_in": 0.15
       },
       "park_city": {
        "type": "ensemble",
-       "members_wet": 22,
+       "members_wet": 31,
        "members": 50,
-       "mean_water_in": 0.1
+       "mean_water_in": 0.15
       }
-     }
-    }
-   ]
-  },
-  {
-   "id": "2027010512",
-   "start": "2027-01-05T05:00:00-07:00",
-   "end": "2027-01-06T05:00:00-07:00",
-   "hours": 24,
-   "window_from": {
-    "model": "GDPS",
-    "cycle": "12/31 00z",
-    "init": "2026-12-30T17:00:00-07:00"
-   },
-   "notes": [
-    {
-     "label": "note",
-     "text": "GFS ends 3 h later"
-    },
-    {
-     "label": "flow (GDPS)",
-     "text": "W warm -3C 100%"
-    },
-    {
-     "label": "modes (GDPS)",
-     "text": "frontal 100%"
-    }
-   ],
-   "models": [
-    {
-     "model": "GFS",
-     "cycle": "12/31 06z",
-     "init": "2026-12-30T23:00:00-07:00",
-     "covers_full_storm": true,
-     "run_ends": "2027-01-06T23:00:00-07:00",
-     "snow_level_ft": {
-      "start": 6800,
-      "end": 6800,
-      "start_below_ground": true,
-      "end_below_ground": true
-     },
-     "flow": "W mild -5C 100%",
-     "modes": "frontal 100%",
-     "points": {
-      "alta": {
-       "type": "deterministic",
-       "water_in": 0.14,
-       "snow_in": 1.9,
-       "snow_in_regime": null
-      },
-      "snowbird": {
-       "type": "deterministic",
-       "water_in": 0.13,
-       "snow_in": 1.8,
-       "snow_in_regime": null
-      },
-      "solitude": {
-       "type": "deterministic",
-       "water_in": 0.13,
-       "snow_in": 1.8,
-       "snow_in_regime": null
-      },
-      "brighton": {
-       "type": "deterministic",
-       "water_in": 0.14,
-       "snow_in": 2.0,
-       "snow_in_regime": null
-      },
-      "park_city": {
-       "type": "deterministic",
-       "water_in": 0.14,
-       "snow_in": 1.9,
-       "snow_in_regime": null
-      }
-     }
-    },
-    {
-     "model": "GDPS",
-     "cycle": "12/31 00z",
-     "init": "2026-12-30T17:00:00-07:00",
-     "covers_full_storm": true,
-     "run_ends": "2027-01-06T17:00:00-07:00",
-     "snow_level_ft": {
-      "start": 7500,
-      "end": 8500,
-      "start_below_ground": true,
-      "end_below_ground": false
-     },
-     "flow": "W warm -3C 100%",
-     "modes": "frontal 100%",
-     "points": {
-      "alta": {
-       "type": "deterministic",
-       "water_in": 0.26,
-       "snow_in": 3.0,
-       "snow_in_regime": null
-      },
-      "snowbird": {
-       "type": "deterministic",
-       "water_in": 0.23,
-       "snow_in": 2.5,
-       "snow_in_regime": null
-      },
-      "solitude": {
-       "type": "deterministic",
-       "water_in": 0.36,
-       "snow_in": 3.7,
-       "snow_in_regime": null
-      },
-      "brighton": {
-       "type": "deterministic",
-       "water_in": 0.29,
-       "snow_in": 3.3,
-       "snow_in_regime": null
-      },
-      "park_city": {
-       "type": "deterministic",
-       "water_in": 0.24,
-       "snow_in": 2.7,
-       "snow_in_regime": null
-      }
-     }
-    },
-    {
-     "model": "IFS",
-     "cycle": "12/31 06z",
-     "init": "2026-12-30T23:00:00-07:00",
-     "covers_full_storm": false,
-     "run_ends": "2027-01-05T23:00:00-07:00",
-     "snow_level_ft": {
-      "start": 7300,
-      "end": 7300,
-      "start_below_ground": false,
-      "end_below_ground": false
-     },
-     "flow": "W warm -1C 100%",
-     "modes": "frontal 100%",
-     "points": {
-      "alta": null,
-      "snowbird": null,
-      "solitude": null,
-      "brighton": null,
-      "park_city": null
-     }
-    },
-    {
-     "model": "GEFS",
-     "cycle": "12/31 06z",
-     "init": "2026-12-30T23:00:00-07:00",
-     "covers_full_storm": true,
-     "run_ends": "2027-01-06T23:00:00-07:00",
-     "snow_level_ft": null,
-     "flow": null,
-     "modes": null,
-     "points": {
-      "alta": {
-       "type": "ensemble",
-       "members_wet": 6,
-       "members": 31,
-       "mean_water_in": 0.08
-      },
-      "snowbird": {
-       "type": "ensemble",
-       "members_wet": 6,
-       "members": 31,
-       "mean_water_in": 0.08
-      },
-      "solitude": {
-       "type": "ensemble",
-       "members_wet": 6,
-       "members": 31,
-       "mean_water_in": 0.08
-      },
-      "brighton": {
-       "type": "ensemble",
-       "members_wet": 6,
-       "members": 31,
-       "mean_water_in": 0.08
-      },
-      "park_city": {
-       "type": "ensemble",
-       "members_wet": 6,
-       "members": 31,
-       "mean_water_in": 0.08
-      }
-     }
-    },
-    {
-     "model": "ENS",
-     "cycle": "12/31 06z",
-     "init": "2026-12-30T23:00:00-07:00",
-     "covers_full_storm": false,
-     "run_ends": "2027-01-05T17:00:00-07:00",
-     "snow_level_ft": null,
-     "flow": null,
-     "modes": null,
-     "points": {
-      "alta": null,
-      "snowbird": null,
-      "solitude": null,
-      "brighton": null,
-      "park_city": null
      }
     }
    ]
@@ -821,6 +640,12 @@
    "start": "2027-01-02T02:00:00-07:00",
    "status": "merged",
    "note": "merged into 2026123018 (12/31 0856 MST)"
+  },
+  {
+   "id": "2027010512",
+   "start": "2027-01-05T05:00:00-07:00",
+   "status": "dropped",
+   "note": "no model's newest run shows it any more (12/31 1518 MST)"
   }
  ]
 }
